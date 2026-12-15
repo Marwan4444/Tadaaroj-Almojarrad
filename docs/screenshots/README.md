@@ -1,12 +1,10 @@
 # Screenshots
 
-Add app screenshots here to display them in the project README.
+Screenshots used in the project README.
 
-Suggested files:
-
-- `splash.png`
-- `search.png`
-- `progression.png`
-- `pdf.png`
-
-Then uncomment the screenshot table in the root `README.md`.
+| File | Description |
+|---|---|
+| `desktop-progression.png` | Windows — salary progression engine |
+| `desktop-pdf.png` | Windows — official PDF preview & print |
+| `mobile-progression.png` | Android — mobile salary progression |
+| `mobile-pdf.png` | Android — mobile PDF preview & print |

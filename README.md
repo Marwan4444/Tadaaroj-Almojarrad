@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="docs/branding/icon-glowing-train.png" alt="Tadaaroj Almojarrad" width="150"/>
+
 # 🚆 Tadaaroj Almojarrad — تدرج المجرد
 
 ### Salary Progression & Bare-Basic Calculation System for Egyptian National Railways
@@ -100,15 +102,21 @@ The app is designed around three principles:
 
 ## 📸 Screenshots
 
-> _Screenshots are stored in [`docs/screenshots/`](docs/screenshots/). Drop the app screenshots there to display them here._
+### 🖥️ Windows — Desktop Experience
 
-<!--
-Once screenshots are added, replace this comment with a table like:
+| Salary Progression Engine | Official PDF Preview & Print |
+|:---:|:---:|
+| <img src="docs/screenshots/desktop-progression.png" width="100%"/> | <img src="docs/screenshots/desktop-pdf.png" width="100%"/> |
 
-| Splash | Search | Progression | PDF Preview |
-|:---:|:---:|:---:|:---:|
-| ![](docs/screenshots/splash.png) | ![](docs/screenshots/search.png) | ![](docs/screenshots/progression.png) | ![](docs/screenshots/pdf.png) |
--->
+### 📱 Android — Mobile Experience
+
+<p align="center">
+  <img src="docs/screenshots/mobile-progression.png" width="320"/>
+  &nbsp;&nbsp;&nbsp;
+  <img src="docs/screenshots/mobile-pdf.png" width="320"/>
+</p>
+
+<sub>Left: mobile salary progression · Right: mobile PDF preview &amp; print</sub>
 
 ---
 
